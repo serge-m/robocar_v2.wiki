@@ -19,6 +19,36 @@ if you are using recorded rosbag `--no-service-check` may be useful to skip the 
 
 Move the pattern to cover all the corners/skews/sizes.
 
+Press "calibrate". After it finishes press "save". 
+The archive is saved into ``/tmp`` by default
+
+.. image:: img/ros-melodic-calibration-tool.jpg
+   :width: 600
+
+
+.. image:: img/ros-melodic-calibration-tool-2.jpg 
+   :width: 600
+
+
+.. image:: img/rqt_image_view.jpg
+   :width: 600
+
+
+.. image:: img/ros-melodic-calibration-tool-3-console-output.jpg
+   :width: 600
+
+
+.. image:: img/calibration-tool.jpg     
+   :width: 600
+
+
+
+
+
+                          
+                
+
+ 
 
 
 Using recorded video with the pattern
