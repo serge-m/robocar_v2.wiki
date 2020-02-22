@@ -28,11 +28,11 @@ Press "calibrate". After it finishes press "save".
 The archive is saved into ``/tmp`` by default
 
 .. image:: img/ros-melodic-calibration-tool.jpg
-   :width: 600
+   :width: 300
 
 
 .. image:: img/ros-melodic-calibration-tool-2.jpg 
-   :width: 600
+   :width: 300
 
 .. image:: img/ros-melodic-calibration-tool-3-console-output.jpg
    :width: 600
