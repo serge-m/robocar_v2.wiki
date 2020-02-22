@@ -1,3 +1,35 @@
+Log in into the machine with the ROS and robocar_v2 installed and camera connected.
+
+Launch the camera node:
+
+.. code-block::
+  
+  roslaunch robocar_config raspicam_1280x960_10fps.launch
+
+
+Launch camera calibration:
+
+.. code-block::
+  
+  rosrun camera_calibration cameracalibrator.py --size 8x5 --sare 0.3 image:=/raspicam_node/image camera:=/raspicam_node 
+
+**Note**
+if you are using recorded rosbag `--no-service-check` may be useful to skip the check in the beginning (``Waiting for service /raspicam_node/set_camera_info ... Service not found``)
+
+
+Move the pattern to cover all the corners/skews/sizes.
+
+Using recorded video with the pattern
+-----------------------------------------
+
+Instead of doing the calibration on the fly one can record the rosbag and then use it for calibration.
+ Stop the redording.
+
+.. code-block::
+  
+  rosbag play ./calibration_1280_960__2_2020-02-22-16-08-17.bag --loop
+
+
 
 Results: 1280x960
 s@se490:~$ ('Wrote calibration data to', '/tmp/calibrationdata.tar.gz')
