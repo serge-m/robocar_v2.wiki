@@ -6,7 +6,12 @@ Launch the camera node:
   
   roslaunch robocar_config raspicam_1280x960_10fps.launch
 
+By default the camera node produces the compressed (JPG) images. The calibration requires raw data. To make the conversion I used ``image_transport``:
 
+.. code-block ::
+  rosrun image_transport republish compressed in:=/raspicam_node/image/ raw out:=/raspicam_node/raw
+
+Alternatively one can do that with a parameter of the raspicam node.
 Launch camera calibration:
 
 .. code-block::
@@ -28,11 +33,6 @@ The archive is saved into ``/tmp`` by default
 
 .. image:: img/ros-melodic-calibration-tool-2.jpg 
    :width: 600
-
-
-.. image:: img/rqt_image_view.jpg
-   :width: 600
-
 
 .. image:: img/ros-melodic-calibration-tool-3-console-output.jpg
    :width: 600
@@ -61,7 +61,16 @@ Let's say you recorded ``calibration_1280_960.bag``. Run the calibration node, t
   
   rosbag play ./calibration_1280_960.bag --loop
 
+
+
 The rest of the calibration is the same.
+
+
+``rqt_image_view`` can be used to check the current image:
+
+
+.. image:: img/rqt_image_view.jpg
+   :width: 600
 
 
 
