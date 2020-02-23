@@ -1,0 +1,8 @@
+ROS melodic supports only python2 by default. However it is still possible to use python3 from ROS. To do that one has to create a virtual environment with python3 and activate it prior to the launch of the node. In the executable ``py`` file of the node one should put the header for python3: ``#!/usr/bin/env python3``
+
+.. code-block::
+
+  export ROBOCAR_BASE=~/robocar_v2/    # change according to your directory structure
+  cd $ROBOCAR_BASE
+  python3 -m venv $ROBOCAR_BASE/py3
+  source $ROBOCAR_BASE/py3/
