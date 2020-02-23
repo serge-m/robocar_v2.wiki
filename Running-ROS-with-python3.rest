@@ -3,6 +3,16 @@ ROS melodic supports only python2 by default. However it is still possible to us
 .. code-block::
 
   export ROBOCAR_BASE=~/robocar_v2/    # change according to your directory structure
+  source $ROBOCAR_BASE/catkin_ws/devel/setup.bash  # activate your ros environment
   cd $ROBOCAR_BASE
   python3 -m venv $ROBOCAR_BASE/py3
-  source $ROBOCAR_BASE/py3/
+  source $ROBOCAR_BASE/py3/bin/activate
+  pip install numpy opencv-python     # and other requirements
+ 
+  # now we can run python3 nodes
+  cd $ROBOCAR_BASE/catkin_ws
+  catkin_make install 
+  rosrun lane_follow lf_node.py 
+
+
+  
